@@ -3,7 +3,7 @@
 ``` shell
 npm run build
 npm version patch
-git push
+git push origin master
 git push --tags
 
 ```
