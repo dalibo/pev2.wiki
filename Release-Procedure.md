@@ -14,3 +14,5 @@ Edit the release changelog on github.
 ``` shell
 npm publish
 ```
+
+Update the codesandbox demo https://codesandbox.io/s/pev2-ry2dd
