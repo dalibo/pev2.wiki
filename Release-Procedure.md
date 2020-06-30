@@ -1,8 +1,8 @@
 # Build library and tag version
 
 ``` shell
-npm run build
 npm version minor
+npm run build
 git push origin master
 git push --tags
 npm run build-app
