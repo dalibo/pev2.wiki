@@ -2,7 +2,6 @@
 
 ``` shell
 npm version minor
-npm run build
 git push origin master
 git push --tags
 ```
@@ -14,6 +13,7 @@ An `index.html` file should be added automatically to release assets by github a
 # Publish to npm
 
 ``` shell
+npm run build-lib
 npm publish
 ```
 
