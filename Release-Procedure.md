@@ -17,4 +17,4 @@ npm run build-lib
 npm publish
 ```
 
-Update the codesandboxes demos at https://codesandbox.io/s/pev2-vanilla-q6coky and https://codesandbox.io/s/pev2-ry2dd
+Update the codesandboxes demos at https://stackblitz.com/edit/pev2-vanilla and https://stackblitz.com/edit/pev2-vite
