@@ -6,7 +6,7 @@ git push origin master
 git push --tags
 ```
 
-Edit the release changelog on github.
+Wait for the automatic build to finish. Edit the release changelog on github.
 
 An `index.html` file should be added automatically to release assets by github actions.
 
