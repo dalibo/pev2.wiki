@@ -18,3 +18,5 @@ An `index.html` file should be added automatically to release assets by github a
 npm run build-lib
 npm publish
 ```
+
+Update the codesandboxes demos at https://stackblitz.com/edit/pev2-vanilla and https://stackblitz.com/edit/pev2-vite
